@@ -1,7 +1,7 @@
 # AI Business Prompt Pack
 
 **Price: US$29 one-off**
-**By Joel Garland — Garland AI**
+**By Joel Garland — Xgo AI**
 
 ## What it is
 
